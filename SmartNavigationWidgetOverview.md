@@ -7,3 +7,12 @@
 <img alt="image" src="https://github.com/user-attachments/assets/0e2a94dd-4f0f-44db-ae1d-254457c01bf0" />
 
 3. Important! All widgets that are intended to be navigable must have the IsFocusable option enabled.
+[SmartNavigationWidgetOverview.pdf](https://github.com/user-attachments/files/24278764/SmartNavigationWidgetOverview.pdf)
+[SmartNavigationWidget-5.0.0.zip](https://github.com/user-attachments/files/24278766/SmartNavigationWidget-5.0.0.zip)
+[SmartNavigationWidget-5.1.0.zip](https://github.com/user-attachments/files/24278767/SmartNavigationWidget-5.1.0.zip)
+[SmartNavigationWidget-5.2.0.zip](https://github.com/user-attachments/files/24278768/SmartNavigationWidget-5.2.0.zip)
+[SmartNavigationWidget-5.3.0.zip](https://github.com/user-attachments/files/24278769/SmartNavigationWidget-5.3.0.zip)
+[SmartNavigationWidget-5.4.0.zip](https://github.com/user-attachments/files/24278770/SmartNavigationWidget-5.4.0.zip)
+[SmartNavigationWidget-5.5.0.zip](https://github.com/user-attachments/files/24278771/SmartNavigationWidget-5.5.0.zip)
+[SmartNavigationWidget-5.6.0.zip](https://github.com/user-attachments/files/24278772/SmartNavigationWidget-5.6.0.zip)
+[SmartNavigationWidget-5.7.0.zip](https://github.com/user-attachments/files/24278773/SmartNavigationWidget-5.7.0.zip)
